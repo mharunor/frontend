@@ -5,7 +5,8 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
     selector: 'app-navigation', 
     standalone: true, 
     imports: [RouterLink, RouterLinkActive], 
-    templateUrl: './navigation.component.html' 
+    templateUrl: './navigation.component.html',
+    styleUrl: './navigation.component.css'
 })
 export class NavigationComponent {
 

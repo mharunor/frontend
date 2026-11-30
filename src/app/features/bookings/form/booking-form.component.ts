@@ -10,7 +10,8 @@ import {  EquipmentResponse, BookingRequest } from '../../../models/rental.model
         CommonModule, 
         FormsModule
     ], 
-    templateUrl: './booking-form.component.html' 
+    templateUrl: './booking-form.component.html',
+    styleUrl: './booking-form.component.css'
 })
 export class BookingFormComponent {
     @Input({ required: true }) booking!: BookingRequest;

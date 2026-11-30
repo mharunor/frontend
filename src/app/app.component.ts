@@ -16,7 +16,8 @@ import { RentalStore } from './store/rental.store';
         DashboardComponent, 
         NavigationComponent
     ], 
-    templateUrl: './app.component.html' 
+    templateUrl: './app.component.html',
+    styleUrl: './app.component.css'
 })
 export class AppComponent {
     readonly store = inject(RentalStore);

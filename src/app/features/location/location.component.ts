@@ -9,7 +9,8 @@ import { RentalApiService } from '../../services/rental-api.service';
         CommonModule, 
         FormsModule
     ], 
-    templateUrl: './location.component.html' 
+    templateUrl: './location.component.html',
+    styleUrl: './location.component.css'
 })
 export class LocationComponent {
     private readonly api = inject(RentalApiService);

@@ -13,7 +13,9 @@ import { BookingListComponent } from './list/booking-list.component';
         BookingFormComponent, 
         BookingListComponent
     ], 
-    templateUrl: './booking-page.component.html' })
+    templateUrl: './booking-page.component.html',
+    styleUrl: './booking-page.component.css'
+})
 export class BookingPageComponent {
     readonly store = inject(RentalStore);
     bookingId: number | null = null;

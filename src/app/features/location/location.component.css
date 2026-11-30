@@ -1,0 +1,15 @@
+:host {
+    display: block;
+}
+
+section {
+    max-width: 48rem;
+}
+
+label {
+    display: inline-block;
+}
+
+input {
+    margin-top: 0.25rem;
+}

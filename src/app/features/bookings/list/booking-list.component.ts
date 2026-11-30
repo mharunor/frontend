@@ -6,7 +6,8 @@ import { BookingResponse } from '../../../models/rental.models';
     selector: 'app-booking-list', 
     standalone: true, 
     imports: [CommonModule], 
-    templateUrl: './booking-list.component.html' 
+    templateUrl: './booking-list.component.html',
+    styleUrl: './booking-list.component.css'
 })
 export class BookingListComponent {
     @Input() items: BookingResponse[] = [];

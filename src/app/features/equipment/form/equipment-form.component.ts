@@ -7,7 +7,8 @@ import { EquipmentRequest } from '../../../models/rental.models';
     selector: 'app-equipment-form', 
     standalone: true, 
     imports: [CommonModule, FormsModule], 
-    templateUrl: './equipment-form.component.html' 
+    templateUrl: './equipment-form.component.html',
+    styleUrl: './equipment-form.component.css'
 })
 export class EquipmentFormComponent {
     @Input({ required: true }) equipment!: EquipmentRequest;

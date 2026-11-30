@@ -1,0 +1,11 @@
+:host {
+    display: block;
+}
+
+table {
+    min-width: 40rem;
+}
+
+p {
+    color: #5c6778;
+}

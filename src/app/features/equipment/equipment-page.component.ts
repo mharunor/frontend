@@ -9,7 +9,8 @@ import { EquipmentListComponent } from './list/equipment-list.component';
     selector: 'app-equipment-page', 
     standalone: true, 
     imports: [CommonModule, EquipmentFormComponent, EquipmentListComponent], 
-    templateUrl: './equipment-page.component.html' 
+    templateUrl: './equipment-page.component.html',
+    styleUrl: './equipment-page.component.css'
 })
 export class EquipmentPageComponent {
     readonly store = inject(RentalStore);
